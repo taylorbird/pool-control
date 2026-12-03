@@ -98,7 +98,7 @@ npm install --save-dev jest
 - [ ] **Step 4: Create .env.example**
 
 ```
-GATEWAY_URL=http://10.33.103.24
+GATEWAY_URL=http://pool-gateway.local
 PORT=3000
 POLL_INTERVAL=500
 ```
@@ -1298,7 +1298,7 @@ Expected: All tests across all test files PASS (state: 5, parser: 13, commands: 
 - [ ] **Step 2: Verify app starts locally (smoke test)**
 
 ```bash
-GATEWAY_URL=http://pool.thebirds.casa node src/index.js
+GATEWAY_URL=http://pool-gateway.local node src/index.js
 ```
 
 In another terminal:

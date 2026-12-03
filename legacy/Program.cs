@@ -307,7 +307,7 @@ namespace poolcontrol
         {
             client.DefaultRequestHeaders.Accept.Clear();
 
-            var response = await client.GetAsync("http://10.33.103.24/WNewSt.htm");
+            var response = await client.GetAsync("http://pool-gateway.local/WNewSt.htm");
             var pageContents = await response.Content.ReadAsStringAsync();
 
             HtmlDocument pageDocument = new HtmlDocument();
@@ -390,7 +390,7 @@ namespace poolcontrol
 
         private static async Task<string> GetPoolSetPoint()
         {
-            var url = "http://10.33.103.24/WNewSt.htm";
+            var url = "http://pool-gateway.local/WNewSt.htm";
     
 
             var httpClient = new HttpClient();
@@ -430,7 +430,7 @@ namespace poolcontrol
             // read temp
 
             Thread.Sleep(1000);
-            response = await client.GetAsync("http://10.33.103.24/WNewSt.htm");
+            response = await client.GetAsync("http://pool-gateway.local/WNewSt.htm");
             pageContents = await response.Content.ReadAsStringAsync();
 
             HtmlDocument pageDocument = new HtmlDocument();

@@ -282,7 +282,7 @@ Environment variables:
 
 | Variable | Required | Default | Description |
 |----------|----------|---------|-------------|
-| `GATEWAY_URL` | Yes | — | Gateway base URL (e.g., `http://10.33.103.24`) |
+| `GATEWAY_URL` | Yes | — | Gateway base URL (e.g., `http://pool-gateway.local`) |
 | `PORT` | No | `3000` | API listen port |
 | `POLL_INTERVAL` | No | `500` | Polling interval in ms |
 
